@@ -44,14 +44,14 @@ html,body{overflow-x:clip}
 .hx-call svg{width:18px;height:18px}
 
 /* Texto principal */
-.hx-wrap{position:relative;z-index:2;height:100%;max-width:1320px;margin:0 auto;display:flex;align-items:flex-end;
-  padding:0 clamp(1.25rem,4vw,3rem) clamp(4.5rem,9vh,6.5rem)}
+.hx-wrap{position:relative;z-index:2;height:100%;max-width:1320px;margin:0 auto;display:flex;align-items:flex-end;align-items:safe flex-end;
+  padding:88px clamp(1.25rem,4vw,3rem) clamp(3.5rem,8vh,6.5rem)}
 .hx-copy{max-width:640px;min-width:0}
-.hx h1{margin:0;font-family:var(--hx-serif);font-weight:500;font-size:clamp(2.3rem,5.6vw,4.1rem);line-height:1.06;letter-spacing:-.02em;
+.hx h1{margin:0;font-family:var(--hx-serif);font-weight:500;font-size:clamp(2rem,min(5.6vw,7vh),4.1rem);line-height:1.06;letter-spacing:-.02em;
   overflow-wrap:break-word;text-wrap:balance;text-shadow:0 1px 3px var(--hx-shadow),0 4px 34px var(--hx-shadow)}
 .hx-kw{display:block;margin-bottom:.9rem;font:600 1rem/1.35 var(--hx-sans);letter-spacing:0;color:var(--hx-gold);text-shadow:0 1px 10px var(--hx-shadow)}
 .hx-gold{display:block;color:var(--hx-gold)}
-.hx-lead{margin:1.1rem 0 1.6rem;max-width:30rem;font:400 1.2rem/1.55 var(--hx-sans);color:var(--hx-cream);text-shadow:0 1px 12px var(--hx-shadow)}
+.hx-lead{margin:clamp(.6rem,1.6vh,1.1rem) 0 clamp(1rem,2.4vh,1.6rem);max-width:30rem;font:400 1.2rem/1.55 var(--hx-sans);color:var(--hx-cream);text-shadow:0 1px 12px var(--hx-shadow)}
 .hx-actions{display:flex;flex-wrap:wrap;gap:.75rem}
 .hx-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:0 1.6rem;border-radius:999px;
   font:700 1.05rem/1 var(--hx-sans);text-decoration:none;cursor:pointer;
@@ -62,7 +62,7 @@ html,body{overflow-x:clip}
 .hx-btn-alt{background:var(--hx-glass);color:var(--hx-white);border:1.5px solid var(--hx-line)}
 .hx-btn:active,.hx-call:active{transform:scale(.98)}
 .hx-btn-alt:hover{background:var(--hx-navy-soft)}
-.hx-trust{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin:1.4rem 0 0;padding:0;list-style:none;font:500 .95rem/1.4 var(--hx-sans);color:var(--hx-cream)}
+.hx-trust{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin:clamp(.8rem,2vh,1.4rem) 0 0;padding:0;list-style:none;font:500 .95rem/1.4 var(--hx-sans);color:var(--hx-cream)}
 .hx-trust li{display:flex;align-items:center;gap:.4rem;text-shadow:0 1px 8px var(--hx-shadow)}
 .hx-trust svg{width:18px;height:18px;color:var(--hx-gold);flex:none}
 
@@ -102,8 +102,8 @@ html,body{overflow-x:clip}
   .hx-badge{height:38px;width:38px}
   .hx-call span{display:none}
   .hx-call{width:44px;padding:0;justify-content:center}
-  .hx-wrap{padding-bottom:3.75rem}
-  .hx h1{font-size:clamp(2.1rem,9.6vw,2.8rem)}
+  .hx-wrap{padding-top:76px;padding-bottom:3.75rem}
+  .hx h1{font-size:clamp(1.8rem,min(9.6vw,5.2svh),2.8rem)}
   .hx-lead{font-size:1.1rem;margin:.9rem 0 1.25rem}
   .hx-actions{flex-direction:column}
   .hx-btn{width:100%}
@@ -115,3 +115,6 @@ html,body{overflow-x:clip}
   .hx-copy,.hx-ch,.hx-cue,.hx-btn,.hx-call{transition:none}
   .hx-btn-main:hover{transform:none}
 }
+
+/* Pantallas bajitas (laptop con barras): se ocultan los 3 datos para que el titular no choque con el logo */
+@media (max-height:640px){.hx-trust{display:none}}

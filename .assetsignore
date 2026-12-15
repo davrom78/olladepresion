@@ -1,0 +1,7 @@
+.git
+.claude
+docs
+README.md
+wrangler.jsonc
+.assetsignore
+node_modules

@@ -1,0 +1,9 @@
+// Publicación automática en Cloudflare Workers (sitio estático, sin build).
+// Cada cambio en la rama master se publica solo.
+{
+  "name": "olladepresion",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}
