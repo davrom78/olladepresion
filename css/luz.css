@@ -25,11 +25,6 @@ html{font-size:17px}
 body{background:var(--bg);color:var(--text)}
 
 /* ── INICIO: se mantiene oscuro y cinematográfico ── */
-.hero-pin-area{--text:#FFFFFF;--text2:#EDE7DF;--dim2:#BDB3A8;--gold2:#E6C873;--gold:#D9B95E;background:#0b0907}
-.hero-inner h1{font-size:clamp(2.1rem,6vw,3.9rem)}
-.hero-p{font-size:1.15rem;font-weight:400}
-.hero-pin-area .btn-gold{color:#fff;border-color:rgba(255,255,255,.55)}
-.scroll-cue{font-size:.75rem}
 
 /* ── TEXTO: más grande y con más peso (nada de letra delgada) ── */
 .p,.pc p,.sc p,.tc blockquote,.pleasure-moments li,.upg-step p,.upg-ben,.sb-row,.w-sub,.urgency p,.hero-p{font-weight:400}
@@ -128,8 +123,6 @@ footer p{font-size:.82rem;color:var(--dim)}
 }
 
 /* ── ARREGLO: letras del inicio en blanco ── */
-.hero-pin-area{color:var(--text)}
-.hero-inner h1{color:#fff}
 .h1-kw{display:block;font-family:var(--sans);font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#E6C873;margin-bottom:1rem;font-style:normal}
 
 /* ── PREGUNTAS FRECUENTES ── */
