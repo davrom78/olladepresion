@@ -172,5 +172,5 @@ footer p{font-size:.82rem;color:var(--dim)}
 .cb-val{flex:none;width:5.2rem;font-size:var(--t-small);color:var(--text2);font-variant-numeric:tabular-nums}
 .cb-val-new{color:var(--gold2);font-weight:700}
 @media (prefers-reduced-motion:reduce){.cb .cb-bar-new{transition:none}}
-.cb-val{width:auto;min-width:3.5rem}
+.cb-val{width:8.2rem;text-align:left}
 .cb-note{font-size:var(--t-small);color:var(--dim);line-height:1.6;margin:.5rem 0 0}
