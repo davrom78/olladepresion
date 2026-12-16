@@ -174,3 +174,27 @@ footer p{font-size:.82rem;color:var(--dim)}
 @media (prefers-reduced-motion:reduce){.cb .cb-bar-new{transition:none}}
 .cb-val{width:8.2rem;text-align:left}
 .cb-note{font-size:var(--t-small);color:var(--dim);line-height:1.6;margin:.5rem 0 0}
+
+/* ── ÍCONOS DE LÍNEA (en vez de emojis) ── */
+.ic{width:1.25em;height:1.25em;display:inline-block;vertical-align:-.22em;color:var(--gold);flex:none}
+.btn .ic,.barra-fija .ic,.btn-wa .ic{color:currentColor}
+.pc-em{width:48px;height:48px;border-radius:12px;background:var(--gold-soft);display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
+.pc-em .ic{width:24px;height:24px}
+.pc::after{background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.25}
+.pc:hover{border-color:rgba(0,77,153,.3)}
+.sb-row i,.upg-ben span:first-child,.pleasure-moments li span:first-child{display:inline-flex;align-items:center}
+.pleasure-moments li span:first-child .ic{width:22px;height:22px}
+.tc-avatar{font:700 .95rem/1 var(--sans);color:var(--gold);background:var(--gold-soft)}
+.tc-stars{color:var(--gold);letter-spacing:.1em}
+.cal-close .ic{color:var(--text)}
+
+/* ── TÍTULOS: tamaño moderado y renglones parejos ── */
+.h2,.pain-q{font-size:clamp(1.6rem,3.2vw,2.4rem);line-height:1.2;text-wrap:balance}
+.turn .h2{max-width:22ch;margin-left:auto;margin-right:auto}
+
+/* ── 5 MECANISMOS: una fila en compu, 3 + 2 en tableta ── */
+.safety-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;width:min(1160px,calc(100vw - 2.5rem));margin-left:50%;transform:translateX(-50%)}
+.safety-grid .sc{flex:1 1 200px;max-width:260px;text-align:left;display:flex;flex-direction:column}
+.safety-grid .sc-icon{margin:0 0 .85rem;color:var(--gold);font:700 1.05rem/1 var(--sans)}
+@media (min-width:1100px){.safety-grid{flex-wrap:nowrap}.safety-grid .sc{max-width:none;flex:1 1 0}}
+@media (max-width:640px){.safety-grid .sc{max-width:none;flex-basis:100%}}

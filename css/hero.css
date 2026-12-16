@@ -32,7 +32,7 @@ html,body{overflow-x:clip}
 
 /* Barra de marca */
 .hx-bar{position:absolute;top:0;left:0;right:0;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:1rem;
-  padding:max(16px,env(safe-area-inset-top)) clamp(1rem,4vw,3rem) 0;max-width:1320px;margin:0 auto}
+  padding:max(16px,env(safe-area-inset-top)) clamp(1rem,4vw,3rem) 0;max-width:1160px;margin:0 auto}
 .hx-brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--hx-ink)}
 .hx-logo{height:34px;width:auto}
 .hx-badge{height:44px;width:44px}
@@ -42,11 +42,11 @@ html,body{overflow-x:clip}
 .hx-call svg{width:18px;height:18px}
 
 /* Video vertical que avanza con el scroll */
-.hx-view{position:absolute;z-index:1;pointer-events:none;top:80px;bottom:24px;right:max(3vw,calc((100% - 1320px)/2 + 2rem));width:min(46vw,calc(100svh * 9 / 16 - 2rem));
+.hx-view{position:absolute;z-index:1;pointer-events:none;top:88px;bottom:32px;right:max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem));width:min(44vw,calc((100svh - 120px) * 3 / 4));
   display:flex;align-items:center}
-.hx-canvas{display:block;width:100%;aspect-ratio:9/16;max-height:calc(100svh - 112px);border-radius:28px;box-shadow:0 0 0 1px var(--hx-ring),0 30px 60px -40px var(--hx-shadow);background:var(--hx-bg) url(../assets/flow/f001.webp) center/cover no-repeat}
+.hx-canvas{display:block;width:100%;aspect-ratio:3/4;max-height:calc(100svh - 120px);border-radius:24px;background:var(--hx-bg) url(../assets/flow/f001.webp) center/cover no-repeat}
 /* Texto principal */
-.hx-wrap{position:relative;z-index:3;height:100%;max-width:1320px;margin:0 auto;display:flex;align-items:center;align-items:safe center;
+.hx-wrap{position:relative;z-index:3;height:100%;max-width:1160px;margin:0 auto;display:flex;align-items:center;align-items:safe center;
   padding:96px clamp(1.25rem,4vw,3rem) 72px}
 .hx-copy{max-width:560px;min-width:0;transition:opacity .35s var(--hx-ease),transform .35s var(--hx-ease)}
 .hx h1{margin:0;font-family:var(--hx-serif);font-weight:500;font-size:clamp(2rem,min(4.8vw,7vh),3.7rem);line-height:1.07;letter-spacing:-.02em;
@@ -69,7 +69,7 @@ html,body{overflow-x:clip}
 .hx-trust svg{width:18px;height:18px;color:var(--hx-royal);flex:none}
 
 /* Los 5 mecanismos */
-.hx-panel{position:absolute;z-index:3;left:max(clamp(1.25rem,4vw,3rem),calc((100% - 1320px)/2 + 3rem));top:50%;width:min(440px,40vw);transform:translateY(-50%);pointer-events:none}
+.hx-panel{position:absolute;z-index:3;left:max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem));top:50%;width:min(440px,40vw);transform:translateY(-50%);pointer-events:none}
 .hx-ch{position:absolute;left:0;right:0;top:0;transform:translateY(-50%);padding:1.4rem 1.5rem;border-radius:22px;background:var(--hx-card);
   box-shadow:0 24px 50px -30px var(--hx-shadow);border:1px solid var(--hx-line);transition:opacity .4s var(--hx-ease),transform .4s var(--hx-ease)}
 .hx-ch-n{display:grid;place-items:center;width:40px;height:40px;margin-bottom:.75rem;border-radius:50%;background:var(--hx-royal);color:var(--hx-dot-ink);font:700 1.05rem/1 var(--hx-sans)}
