@@ -140,6 +140,7 @@ p,li,span,label,dd{text-wrap:pretty}
 .rail::-webkit-scrollbar{display:none}
 .rail .review{flex:0 0 min(380px,84vw);scroll-snap-align:start;background:var(--paper);box-shadow:0 30px 60px -44px rgba(0,0,0,.4);transition:opacity .4s ease}
 .rail .review.rv{opacity:1;transform:none}
+.rail .review{display:flex;flex-direction:column}.rail .review figcaption{margin-top:auto;padding-top:18px}
 .rail-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin:8px 0 0}
 .rail-dots{display:flex;gap:8px}
 .rail-dots button{width:8px;height:8px;padding:0;border:0;border-radius:999px;background:#C3C7CA;cursor:pointer;transition:width .3s ease,background .3s ease}
