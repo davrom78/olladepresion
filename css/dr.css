@@ -255,3 +255,9 @@ footer h3{font:600 12px var(--b);color:var(--muted)}
   .hx .hero-cta .btn{width:100%;justify-content:center}
   .hx-canvas{background-size:contain}
 }
+/* 12/16/2026: celular. Títulos de sección centrados (tamaños y preguntas) */
+@media (max-width:760px){
+  #tamanos .sizes-grid>div>.eyebrow,#tamanos .sizes-grid>div>.h2,#tamanos .same,
+  #preguntas .faq>div:first-child>.eyebrow,#preguntas .faq>div:first-child>.h2{text-align:center;margin-left:auto;margin-right:auto}
+  #tamanos .btn-ar{display:flex;width:fit-content;margin-left:auto;margin-right:auto}
+}
