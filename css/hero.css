@@ -102,7 +102,7 @@ html,body{overflow-x:clip}
   .hx-call{width:44px;padding:0;justify-content:center}
   .hx-view{inset:0;width:auto;right:0}
   .hx-canvas{width:100%;height:100%;aspect-ratio:auto;max-height:none;border-radius:0;box-shadow:none}
-  .hx-canvas{transform:translateY(-12svh) scale(.82);transform-origin:50% 0;transition:transform .5s var(--hx-ease)}
+  .hx-canvas{transform:translateY(-14svh) scale(.8);transform-origin:50% 0;transition:transform .5s var(--hx-ease)}
   .js .hx.past-1 .hx-canvas{transform:none}
   .hx-cue{display:none}
   .hx-view::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to top,var(--hx-fade) 0%,var(--hx-fade) 45%,var(--hx-fade-0) 100%);transition:opacity .35s var(--hx-ease)}
@@ -114,7 +114,7 @@ html,body{overflow-x:clip}
   .hx-actions{flex-direction:column}
   .hx-btn{width:100%;min-height:52px}
   .hx-trust{font-size:.88rem}
-  .hx-panel{left:1rem;right:1rem;top:auto;bottom:2rem;width:auto;transform:none}
+  .hx-panel{left:1rem;right:1rem;top:auto;bottom:calc(88px + env(safe-area-inset-bottom));width:auto;transform:none}
   .hx-ch{top:auto;bottom:0;transform:none;padding:1rem 1.15rem}
   .js .hx-ch{transform:translateY(12px)}
   .js .hx-ch.on{transform:none}

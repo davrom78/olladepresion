@@ -3,9 +3,9 @@
 // - Con conexión 2G o "ahorro de datos" se queda en el primer cuadro.
 // - Muestra los 5 mecanismos del folleto según el cuadro.
 (function(){
-  var N = 111;
+  var N = 115;
   // Cuadro donde empieza cada mecanismo (1 al 5); antes del 9 se ve el titular
-  var CH = [9, 58, 70, 79, 89];
+  var CH = [9, 58, 70, 81, 92];
   var root = document.querySelector('.hx');
   var canvas = document.getElementById('heroCanvas');
   if(!root || !canvas) return;
