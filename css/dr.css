@@ -235,3 +235,9 @@ footer h3{font:600 12px var(--b);color:var(--muted)}
   .hx .hero-cta .btn{min-height:50px}
 }
 .hx-ch{background:#fff}
+
+/* 12/16/2026: cuadro 1:1 fijo para la olla en computadora y tablet (nunca se corta la tapa) */
+@media (min-width:761px){
+  .hx-view{width:var(--cvW);display:flex;align-items:center;justify-content:center}
+  .hx-canvas{width:var(--cvW);height:var(--cvW);aspect-ratio:1/1;max-height:none;flex:none}
+}

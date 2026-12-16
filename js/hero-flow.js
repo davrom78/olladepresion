@@ -37,7 +37,8 @@
     var key = i + '|' + W + 'x' + H;
     if(key === lastKey) return;
     lastKey = key;
-    var im = imgs[i], s = Math.min(W / im.naturalWidth, H / im.naturalHeight), dw = im.naturalWidth * s, dh = im.naturalHeight * s;
+    // margen de 6% por lado: la olla y la tapa siempre completas dentro del cuadro
+    var im = imgs[i], s = Math.min(W / im.naturalWidth, H / im.naturalHeight) * 0.88, dw = im.naturalWidth * s, dh = im.naturalHeight * s;
     ctx.fillStyle = '#fff';
     ctx.fillRect(0, 0, W, H);
     ctx.drawImage(im, (W - dw) / 2, (H - dh) / 2, dw, dh);
