@@ -213,7 +213,7 @@ footer h3{font:600 12px var(--b);color:var(--muted)}
 /* PORTADA ANIMADA (prueba 12/16/2026): fondo blanco, olla a la derecha, azul desde la izquierda, letras encima */
 .ancla{position:absolute;top:0}
 .hx{--cvR:max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem));--cvW:min(40vw,560px,calc(100svh - var(--navh) - 48px))}
-.hx-shade{position:absolute;z-index:2;top:0;bottom:0;left:0;width:calc(100% - var(--cvR) - var(--cvW) + 40px);background:linear-gradient(90deg,#00295A 0%,#003470 calc(100% - 100px),rgba(0,52,112,0) 100%);pointer-events:none}
+.hx-shade{position:absolute;z-index:2;top:0;bottom:0;left:0;width:calc(100% - var(--cvR) - var(--cvW) + 30px);background:linear-gradient(90deg,#00295A 0%,#003470 calc(100% - 170px),rgba(0,52,112,.55) calc(100% - 85px),rgba(0,52,112,0) 100%);pointer-events:none}
 @media (min-width:761px){
   .hx-view{right:var(--cvR);width:var(--cvW)}
   .hx-copy{max-width:min(460px,calc(100vw - var(--cvR) - var(--cvW) - 220px))}
@@ -234,3 +234,4 @@ footer h3{font:600 12px var(--b);color:var(--muted)}
   .hx .hero-cta{flex-direction:column;align-items:stretch;max-width:420px;margin:0 auto}
   .hx .hero-cta .btn{min-height:50px}
 }
+.hx-ch{background:#fff}

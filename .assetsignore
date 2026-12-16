@@ -1,7 +1,5 @@
-.git
-.claude
 docs
 README.md
 wrangler.jsonc
+.git
 .assetsignore
-node_modules
