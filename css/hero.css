@@ -44,7 +44,7 @@ html,body{overflow-x:clip}
 /* Video vertical que avanza con el scroll */
 .hx-view{position:absolute;z-index:1;pointer-events:none;top:88px;bottom:32px;right:max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem));width:min(40vw,520px,calc((100svh - 120px) * 3 / 4));
   display:flex;align-items:center}
-.hx-canvas{display:block;width:100%;aspect-ratio:3/4;max-height:calc(100svh - 120px);border-radius:24px;background:var(--hx-bg) url(../assets/flow/f001.webp) center/cover no-repeat}
+.hx-canvas{display:block;width:100%;aspect-ratio:3/4;max-height:calc(100svh - 120px);border-radius:24px;background:var(--hx-bg) url(../assets/flow/f001.webp?v=cuadro1) center/cover no-repeat}
 /* Texto principal */
 .hx-wrap{position:relative;z-index:3;height:100%;max-width:1160px;margin:0 auto;display:flex;align-items:center;align-items:safe center;
   padding:96px clamp(1.25rem,4vw,3rem) 72px}

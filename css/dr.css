@@ -245,3 +245,13 @@ footer h3{font:600 12px var(--b);color:var(--muted)}
 @media (max-width:760px){
   .js .hx.past-1 .hx-canvas{transform:translateY(-6svh) scale(.9)}
 }
+/* 12/16/2026: celular. Titulares, texto y botones de la portada centrados con el mismo margen a cada lado */
+@media (max-width:760px){
+  .hx-wrap{justify-content:center}
+  .hx-copy{width:100%;max-width:440px;margin:0 auto;text-align:center}
+  .hx-copy .eyebrow,.hx-copy .hx-lead{margin-left:auto;margin-right:auto}
+  .hx h1 .h1-l{white-space:normal}
+  .hx .hero-cta{width:100%;max-width:none;margin:0}
+  .hx .hero-cta .btn{width:100%;justify-content:center}
+  .hx-canvas{background-size:contain}
+}

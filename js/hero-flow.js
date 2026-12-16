@@ -15,7 +15,7 @@
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var c = navigator.connection || {};
   var ahorro = !!c.saveData || /(^|-)2g$/.test(c.effectiveType || '');
-  var url = function(i){ return 'assets/flow/f' + String(i + 1).padStart(3, '0') + '.webp'; };
+  var url = function(i){ return 'assets/flow/f' + String(i + 1).padStart(3, '0') + '.webp?v=cuadro1'; };
 
   var imgs = new Array(N), ok = new Array(N);
   var cur = 0, running = false, lastKey = '', W = 0, H = 0, pinTotal = 0, chOn = -2;
