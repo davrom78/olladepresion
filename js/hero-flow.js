@@ -127,6 +127,12 @@
       (function next(){ while(active < 4 && k < order.length){ active++; load(order[k++], function(){ active--; next(); }); } })();
     });
   });
+  // Solo para revisar: con ?pasos en la dirección, las teclas 1 a 5 llevan a cada mecanismo.
+  if(/[?&]pasos/.test(location.search)) window.addEventListener('keydown', function(e){
+    var n = Number(e.key); if(!(n >= 1 && n <= 5)) return;
+    var f = [30, 61, 72, 83, 98][n - 1], top = root.getBoundingClientRect().top + window.pageYOffset;
+    window.scrollTo(0, Math.round(top + f / (N - 1) * pinTotal));
+  });
   window.addEventListener('scroll', go, { passive: true });
   window.addEventListener('resize', function(){ size(); go(); }, { passive: true });
   if(window.ResizeObserver) new ResizeObserver(function(){ size(); go(); }).observe(canvas);
