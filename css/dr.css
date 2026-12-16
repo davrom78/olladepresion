@@ -241,3 +241,7 @@ footer h3{font:600 12px var(--b);color:var(--muted)}
   .hx-view{width:var(--cvW);display:flex;align-items:center;justify-content:center}
   .hx-canvas{width:var(--cvW);height:var(--cvW);aspect-ratio:1/1;max-height:none;flex:none}
 }
+/* 12/16/2026: en celular la olla sube un poco al pasar a los mecanismos para que la tarjeta no la tape */
+@media (max-width:760px){
+  .js .hx.past-1 .hx-canvas{transform:translateY(-6svh) scale(.9)}
+}
