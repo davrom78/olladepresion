@@ -265,3 +265,6 @@ footer{background:#000;color:#D1D3D4;padding:clamp(64px,10vh,110px) 0 0;overflow
 .cal-modal-inner{position:relative;width:min(760px,100%);max-height:90vh;overflow:auto;border-radius:22px;background:#fff;padding:44px 16px 16px}
 .cal-close{position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;border:0;background:var(--bg);display:grid;place-items:center;cursor:pointer;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv,.pass{opacity:1;transform:none}}
+/* números de la serif con cifras alineadas (sin colas hacia abajo) */
+.big50,.scard .n,.steps b,.size b,.upg-step::before,.route{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.big50{line-height:.9;margin-bottom:8px}
