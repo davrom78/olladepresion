@@ -103,3 +103,41 @@ function closeCalModal(){
   document.body.style.overflow = '';
 }
 document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeCalModal(); });
+
+// Reseñas: tarjetas que pasan solas cada 5 s; se pausan al tocar o pasar el mouse
+(function(){
+  var rail=document.getElementById('rail'),dots=document.getElementById('railDots');
+  if(!rail||!dots)return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cards=[].slice.call(rail.querySelectorAll('.review')),cur=0,timer=null,paused=false,visible=false,resumeT=null;
+  cards.forEach(function(c,k){
+    var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ver reseña '+(k+1)+' de '+cards.length);
+    b.addEventListener('click',function(){go(k);hold()});dots.appendChild(b);
+  });
+  var dotBtns=[].slice.call(dots.children);
+  function off(k){return cards[k].offsetLeft-cards[0].offsetLeft}
+  function maxIdx(){var lim=rail.scrollWidth-rail.clientWidth-2;for(var k=0;k<cards.length;k++){if(off(k)>=lim)return k}return cards.length-1}
+  function go(k){var m=maxIdx();if(k>m)k=0;if(k<0)k=m;cur=k;rail.scrollTo({left:off(k),behavior:reduce?'auto':'smooth'})}
+  function mark(){
+    var x=rail.scrollLeft,best=0,bd=1e9,m=maxIdx();
+    cards.forEach(function(c,k){var d=Math.abs(off(k)-x);if(d<bd){bd=d;best=k}});
+    if(x>=rail.scrollWidth-rail.clientWidth-2)best=m;
+    cur=best;
+    dotBtns.forEach(function(b,k){b.hidden=k>m;b.setAttribute('aria-current',k===best?'true':'false')});
+  }
+  function tick(){if(!paused&&visible&&!document.hidden)go(cur+1)}
+  function hold(){paused=true;clearTimeout(resumeT);resumeT=setTimeout(function(){paused=false},8000)}
+  rail.addEventListener('scroll',function(){requestAnimationFrame(mark)},{passive:true});
+  rail.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')paused=true});
+  rail.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')paused=false});
+  rail.addEventListener('touchstart',hold,{passive:true});
+  rail.addEventListener('focusin',function(){paused=true});
+  rail.addEventListener('focusout',function(){paused=false});
+  var pv=document.getElementById('railPrev'),nx=document.getElementById('railNext');
+  if(pv)pv.addEventListener('click',function(){go(cur-1);hold()});
+  if(nx)nx.addEventListener('click',function(){go(cur+1);hold()});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting},{threshold:.3}).observe(rail);else visible=true;
+  addEventListener('resize',mark,{passive:true});
+  mark();
+  if(!reduce)timer=setInterval(tick,5000);
+})();

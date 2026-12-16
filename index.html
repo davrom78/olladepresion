@@ -140,8 +140,8 @@
 <link rel="preload" as="image" href="assets/flow/f001.webp" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
-<link rel="stylesheet" href="css/hero.css?v=20261216g">
-<link rel="stylesheet" href="css/v2.css?v=20261216g">
+<link rel="stylesheet" href="css/hero.css?v=20261216h">
+<link rel="stylesheet" href="css/v2.css?v=20261216h">
 <meta name="theme-color" content="#FFFFFF">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <!-- Microsoft Clarity: mapas de calor y grabaciones (gratis) -->
@@ -231,14 +231,10 @@ if(n&&window.clarity)clarity('event',n);},true);
         <figure><img src="assets/rec/m-2.webp" srcset="assets/rec/m-2-sm.webp 480w, assets/rec/m-2.webp 800w" sizes="(max-width:860px) 90vw, 590px" alt="Nueva Olla de Presión con la tapa a un lado" width="800" height="1000" loading="lazy"></figure>
         <div class="st"><span class="n">02</span><h3>Pin de bloqueo</h3><p>A medida que aumenta la presión, el pin de bloqueo se eleva y evita que la perilla se gire.</p></div>
       </article>
-      <article class="mech rv">
-        <figure><img src="assets/rec/m-3.webp" srcset="assets/rec/m-3-sm.webp 324w, assets/rec/m-3.webp 540w" sizes="(max-width:860px) 90vw, 590px" alt="Tapa de la olla vista desde arriba" width="540" height="675" loading="lazy"></figure>
-        <div class="st"><span class="n">03</span><h3>Mecanismo del pin de bloqueo</h3><p>Antes llamado válvula de seguridad interna. Libera automáticamente el exceso de presión si la válvula reguladora llegara a bloquearse.</p></div>
-      </article>
-      <article class="mech rv">
-        <figure><img src="assets/rec/m-4.webp" srcset="assets/rec/m-4-sm.webp 324w, assets/rec/m-4.webp 540w" sizes="(max-width:860px) 90vw, 590px" alt="Parte superior de la tapa con la perilla" width="540" height="675" loading="lazy"></figure>
-        <div class="st"><span class="n">04</span><h3>Ventana de liberación de presión</h3><p>Si la válvula reguladora y el mecanismo del pin de bloqueo fallaran, esta ventana se activa sola para liberar el vapor de forma segura.</p></div>
-      </article>
+      <div class="mech-pair">
+        <article class="mtext rv"><span class="n">03</span><h3>Mecanismo del pin de bloqueo</h3><p>Antes llamado válvula de seguridad interna. Libera automáticamente el exceso de presión si la válvula reguladora llegara a bloquearse.</p><p class="in">Va por dentro de la tapa.</p></article>
+        <article class="mtext rv d1"><span class="n">04</span><h3>Ventana de liberación de presión</h3><p>Si la válvula reguladora y el mecanismo del pin de bloqueo fallaran, esta ventana se activa sola para liberar el vapor de forma segura.</p><p class="in">Va por dentro de la tapa.</p></article>
+      </div>
       <article class="mech rv">
         <figure><img src="assets/rec/m-5.webp" srcset="assets/rec/m-5-sm.webp 324w, assets/rec/m-5.webp 540w" sizes="(max-width:860px) 90vw, 590px" alt="Perilla indicadora de presión con zona roja y verde" width="540" height="675" loading="lazy"></figure>
         <div class="st"><span class="n">05</span><h3>Perilla indicadora de presión</h3><p>Aguja en la zona roja: hay presión dentro, no abras la tapa. En la zona verde: no hay presión y puedes abrirla con confianza.</p><p class="src">Nombres y descripciones del folleto oficial de Royal Prestige®.</p></div>
@@ -352,7 +348,7 @@ if(n&&window.clarity)clarity('event',n);},true);
     <h2 class="h2 rv" id="res-t">No nos creas a nosotros. Créeles a ellas.</h2>
     <p class="lead rv d1">DR Company California tiene 5.0 estrellas en Google, con 5 opiniones. Aquí están todas, junto con lo que dicen otras clientas de Royal Prestige®.</p>
   </div>
-  <div class="rail" id="rail">
+  <div class="rail" id="rail" aria-roledescription="carrusel" aria-label="Reseñas de clientas">
     <figure class="review rv"><div class="stars" role="img" aria-label="5 estrellas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>Good service than you!</blockquote><figcaption><span class="av">G</span><span><b>Gabriela D.</b><small>Reseña de Google · Diciembre 2026</small></span></figcaption></figure>
     <figure class="review rv d1"><div class="stars" role="img" aria-label="5 estrellas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>Did a great job and was so friendly 👍🏼</blockquote><figcaption><span class="av">E</span><span><b>Erendira</b><small>Reseña de Google · Diciembre 2026</small></span></figcaption></figure>
     <figure class="review rv d2"><div class="stars" role="img" aria-label="5 estrellas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>Oh Dios mío, qué maravillosa olla. Mis hijos ya no quieren comer fuera, prefieren mi comida. Eso nunca me había pasado.</blockquote><figcaption><span class="av">C</span><span><b>Consuelo N.</b><small>Cliente Royal Prestige® · EE.UU.</small></span></figcaption></figure>
@@ -362,7 +358,7 @@ if(n&&window.clarity)clarity('event',n);},true);
     <figure class="review rv"><div class="stars" role="img" aria-label="5 estrellas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>Boté todas esas asquerosas ollas de aluminio. Los alimentos quedan con un sabor totalmente diferente. Cocino las proteínas sin sal, sin grasa y una mínima cantidad de agua. Son unas joyas.</blockquote><figcaption><span class="av">L</span><span><b>Lucía R.</b><small>Foro de cocina · Testimonio real</small></span></figcaption></figure>
     <figure class="review rv d1"><div class="stars" role="img" aria-label="5 estrellas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>En solo 3 minutos liberas la presión y la abres con total seguridad. Sin chorritos de agua ni maniobras riesgosas. Innovación y tranquilidad en tu cocina.</blockquote><figcaption><span class="av">RP</span><span><b>Distribuidor RP</b><small>TikTok · Demostración en vivo</small></span></figcaption></figure>
   </div>
-  <p class="rail-hint">Desliza para ver más</p>
+  <div class="rail-nav" id="railNav"><button type="button" class="rn-btn" id="railPrev" aria-label="Reseña anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="rail-dots" id="railDots"></div><button type="button" class="rn-btn" id="railNext" aria-label="Reseña siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 </section>
 
 <!-- 5 · TAMAÑOS -->
@@ -491,8 +487,8 @@ if(n&&window.clarity)clarity('event',n);},true);
   </div>
 </div>
 
-<script src="js/hero-flow.js?v=20261216g"></script>
-<script src="js/v2.js?v=20261216g" defer></script>
+<script src="js/hero-flow.js?v=20261216h"></script>
+<script src="js/v2.js?v=20261216h" defer></script>
 <!-- BARRA FIJA (celular) -->
 <nav class="barra-fija" id="barraFija" aria-label="Contacto rápido">
   <a class="bf-wa" href="https://wa.me/19512068960?text=Hola,%20me%20interesa%20la%20nueva%20Olla%20de%20Presi%C3%B3n,%20mi%20nombre%20es%20" target="_blank"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg> WhatsApp</a>
