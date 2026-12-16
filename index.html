@@ -137,12 +137,14 @@
 <!-- Hreflang -->
 <link rel="alternate" hreflang="es" href="https://presion.drcompany.online/">
 
-<link rel="preload" as="image" href="assets/flow/f001.webp" fetchpriority="high">
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/rec/hero-olla.webp" media="(min-width:861px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/rec/hero-olla-sm.webp" media="(max-width:860px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/poppins-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
-<link rel="stylesheet" href="css/hero.css?v=20261216p">
-<link rel="stylesheet" href="css/v2.css?v=20261216p">
-<meta name="theme-color" content="#FFFFFF">
+<link rel="stylesheet" href="css/hero.css?v=20261216q">
+<link rel="stylesheet" href="css/v2.css?v=20261216q">
+<link rel="stylesheet" href="css/dr.css?v=20261216q">
+<meta name="theme-color" content="#004D99">
 <script>document.documentElement.classList.replace('no-js','js')</script>
 <!-- Microsoft Clarity: mapas de calor y grabaciones (gratis) -->
 <script>
@@ -154,28 +156,76 @@ if(n&&window.clarity)clarity('event',n);},true);
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-shield-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol><symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol><symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol><symbol id="i-badge-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-pot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/></symbol><symbol id="i-armchair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol><symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></symbol><symbol id="i-phone-m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol><symbol id="i-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 8 4 4-4 4"/><path d="M2 12h20"/><path d="m6 8-4 4 4 4"/></symbol><symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol><symbol id="i-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol><symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.708 7"/></symbol><symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol><symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol></defs></svg>
-<section class="hx" id="top" aria-label="Nueva Olla de Presión Royal Prestige">
-  <div class="hx-stage">
-    <div class="hx-bar">
-      <a class="hx-brand" href="https://drcompany.online" aria-label="DR Company California, Distribuidor Autorizado de Royal Prestige">
-        <img class="hx-logo" src="assets/img/logo_drcc.webp" alt="DR Company California" width="280" height="77">
-        <img class="hx-badge" src="assets/img/distribuidor-autorizado-80.webp" alt="Distribuidor Autorizado de Royal Prestige" width="80" height="80">
-      </a>
-      <a class="hx-call" href="tel:+19512068960" aria-label="Llamar al (951) 206-8960"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6.6 3.5l2.6.4 1.2 3.6-1.8 1.4a12 12 0 0 0 6.5 6.5l1.4-1.8 3.6 1.2.4 2.6c-.1 1.2-1.1 2.1-2.3 2.1C10 19.5 4.5 14 4.5 5.8c0-1.2.9-2.2 2.1-2.3z"/></svg><span>(951) 206-8960</span></a>
-    </div>
+<div class="fondo" id="fondo" aria-hidden="true">
+  <img src="assets/rec/fondo-1.webp" srcset="assets/rec/fondo-1-sm.webp 800w, assets/rec/fondo-1.webp 1205w" sizes="100vw" alt="" width="1205" height="1205" loading="lazy" decoding="async" class="on">
+  <img src="assets/rec/fondo-2.webp" srcset="assets/rec/fondo-2-sm.webp 800w, assets/rec/fondo-2.webp 1205w" sizes="100vw" alt="" width="1205" height="1205" loading="lazy" decoding="async">
+  <img src="assets/rec/fondo-3.webp" srcset="assets/rec/fondo-3-sm.webp 800w, assets/rec/fondo-3.webp 1205w" sizes="100vw" alt="" width="1205" height="1205" loading="lazy" decoding="async">
+</div>
 
+<div class="topbar">Distribuidor Autorizado Independiente de Royal Prestige®</div>
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="nav-brand" href="https://drcompany.online" aria-label="DR Company California, Distribuidor Autorizado de Royal Prestige">
+      <img class="nav-logo" src="assets/img/logo_drcc.webp" alt="DR Company California" width="280" height="77">
+      <img class="nav-badge" src="assets/img/distribuidor-autorizado-80.webp" alt="Distribuidor Autorizado de Royal Prestige" width="80" height="80">
+    </a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#seguridad">Seguridad</a><a href="#recetas">Recetas</a><a href="#resenas">Reseñas</a><a href="#tamanos">Tamaños</a><a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/19512068960?text=Hola,%20me%20interesa%20la%20nueva%20Olla%20de%20Presi%C3%B3n,%20mi%20nombre%20es%20" target="_blank" rel="noopener">Solicita información</a>
+    <button class="nav-menu" id="navMenu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDrop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="nav-drop" id="navDrop" hidden>
+    <a href="#seguridad">Seguridad</a><a href="#recetas">Recetas</a><a href="#resenas">Reseñas</a><a href="#tamanos">Tamaños</a><a href="#preguntas">Preguntas</a>
+    <a class="nav-drop-cta" href="https://wa.me/19512068960?text=Hola,%20me%20interesa%20la%20nueva%20Olla%20de%20Presi%C3%B3n,%20mi%20nombre%20es%20" target="_blank" rel="noopener">Solicita información</a>
+  </div>
+</header>
+
+<section class="hero" id="top" aria-labelledby="hero-t" data-fondo="0">
+  <div class="hero-media"><img src="assets/rec/hero-olla.webp" srcset="assets/rec/hero-olla-sm.webp 760w, assets/rec/hero-olla.webp 1205w" sizes="(max-width:860px) 100vw, 62vw" alt="Nueva Olla de Presión Royal Prestige en una cocina, con verduras frescas" width="1205" height="1205" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">Nueva Olla de Presión Royal Prestige®</p>
+      <h1 id="hero-t"><span class="h1-l">Con un tercio</span> <span class="h1-l hl">menos de tiempo.</span></h1>
+      <p class="lead">5 mecanismos de seguridad. Cero miedo.</p>
+      <div class="hero-cta">
+        <a class="btn btn-main" href="https://wa.me/19512068960?text=Hola,%20me%20interesa%20la%20nueva%20Olla%20de%20Presi%C3%B3n,%20mi%20nombre%20es%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>Escríbenos por WhatsApp</a>
+        <a class="btn btn-ar" href="https://ar.drcc.online"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z"/><circle cx="12" cy="13.2" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Verla en mi cocina</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- 1 · MIEDO -->
+<section class="sec" id="miedo" aria-labelledby="miedo-t" data-fondo="0">
+  <div class="wrap">
+    <p class="sinmiedo rv">Cocina <span class="hl-dk">sin miedo</span></p>
+    <div class="miedo-t">
+      <p class="eyebrow rv">Seamos honestas</p>
+      <h2 class="h2 rv" id="miedo-t">La olla de presión te daba miedo. <span class="hl-dk">Y tenía sentido.</span></h2>
+      <p class="lead rv d1">Creciste escuchando de la vecina a la que “le explotó la olla”, o de la tía que se quemó con el vapor. Ese miedo viene de ollas que no tenían bloqueo. Esta es otra historia.</p>
+    </div>
+    <div class="miedo-grid">
+      <div class="mcard rv"><svg class="ic" aria-hidden="true"><use href="#i-shield-alert"/></svg><h3>“Me da terror abrirla”</h3><p>En las ollas antiguas, si la abrías con presión, el vapor salía con fuerza. Aquí el pin de bloqueo no deja girar la perilla mientras hay presión.</p></div>
+      <div class="mcard rv d1"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><h3>“Paso la vida en la cocina”</h3><p>Los frijoles, la carne, la birria: horas frente a la estufa. Según Royal Prestige®, esta olla reduce el tiempo de cocción en un tercio.</p></div>
+      <div class="mcard rv d2"><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg><h3>“El gas me sale carísimo”</h3><p>Cada hora con la estufa encendida cuenta. Menos tiempo de cocción también es menos tiempo con el fuego prendido.</p></div>
+    </div>
+    <h2 class="turn rv">¿Y si esa olla que tanto miedo te daba ahora tuviera <em>5 mecanismos de seguridad</em>?</h2>
+  </div>
+</section>
+
+<section class="hx" id="seguridad" aria-label="Los 5 mecanismos de seguridad">
+  <div class="hx-stage">
     <div class="hx-view" aria-hidden="true">
       <canvas class="hx-canvas" id="heroCanvas"></canvas>
     </div>
 
     <div class="hx-wrap">
       <div class="hx-copy">
-        <h1><span class="hx-kw">Nueva Olla de Presión Royal Prestige®</span>Con un tercio <span class="hx-acc">menos de tiempo.</span></h1>
-        <p class="hx-lead">5 mecanismos de seguridad. Cero miedo.</p>
-        <div class="hx-actions">
-          <a class="hx-btn hx-btn-main" href="https://wa.me/19512068960?text=Hola,%20me%20interesa%20la%20nueva%20Olla%20de%20Presi%C3%B3n,%20mi%20nombre%20es%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>Escríbenos por WhatsApp</a>
-          <a class="hx-btn hx-ar" href="https://ar.drcc.online"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z"/><circle cx="12" cy="13.2" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Verla en mi cocina</a>
-        </div>
+        <p class="eyebrow">Del folleto oficial</p>
+        <h2>Conoce sus <span class="hl-dk">5 mecanismos</span> de seguridad</h2>
+        <p class="hx-lead">Baja despacio y te los mostramos uno por uno.</p>
       </div>
     </div>
 
@@ -192,30 +242,12 @@ if(n&&window.clarity)clarity('event',n);},true);
   </div>
 </section>
 
-<!-- 1 · MIEDO -->
-<section class="sec" id="miedo" aria-labelledby="miedo-t">
-  <div class="wrap">
-    <p class="sinmiedo rv">Cocina sin miedo</p>
-    <div class="miedo-t">
-      <p class="eyebrow rv">Seamos honestas</p>
-      <h2 class="h2 rv" id="miedo-t">La olla de presión te daba miedo. Y tenía sentido.</h2>
-      <p class="lead rv d1">Creciste escuchando de la vecina a la que “le explotó la olla”, o de la tía que se quemó con el vapor. Ese miedo viene de ollas que no tenían bloqueo. Esta es otra historia.</p>
-    </div>
-    <div class="miedo-grid">
-      <div class="mcard rv"><svg class="ic" aria-hidden="true"><use href="#i-shield-alert"/></svg><h3>“Me da terror abrirla”</h3><p>En las ollas antiguas, si la abrías con presión, el vapor salía con fuerza. Aquí el pin de bloqueo no deja girar la perilla mientras hay presión.</p></div>
-      <div class="mcard rv d1"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><h3>“Paso la vida en la cocina”</h3><p>Los frijoles, la carne, la birria: horas frente a la estufa. Según Royal Prestige®, esta olla reduce el tiempo de cocción en un tercio.</p></div>
-      <div class="mcard rv d2"><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg><h3>“El gas me sale carísimo”</h3><p>Cada hora con la estufa encendida cuenta. Menos tiempo de cocción también es menos tiempo con el fuego prendido.</p></div>
-    </div>
-    <h2 class="turn rv">¿Y si esa olla que tanto miedo te daba ahora tuviera <em>5 mecanismos de seguridad</em>?</h2>
-  </div>
-</section>
-
 <!-- 2 · MECANISMOS -->
 <section class="sec" id="mecanismos" aria-labelledby="mec-t">
   <div class="wrap">
     <div class="mec-head">
       <p class="eyebrow rv">Del folleto oficial</p>
-      <h2 class="h2 rv" id="mec-t">No es un seguro. Son cinco, trabajando juntos.</h2>
+      <h2 class="h2 rv" id="mec-t">No es un seguro. <span class="hl-dk">Son cinco</span>, trabajando juntos.</h2>
     </div>
     <div class="mechs">
       <article class="mech rv">
@@ -243,7 +275,7 @@ if(n&&window.clarity)clarity('event',n);},true);
   <div class="wrap">
     <div class="tiempo-t">
       <p class="eyebrow rv">El tiempo que recuperas</p>
-      <h2 class="h2 rv" id="tiempo-t">Un tercio menos de tiempo en la estufa</h2>
+      <h2 class="h2 rv" id="tiempo-t">Un tercio menos de tiempo <span class="hl-dk">en la estufa</span></h2>
     </div>
     <div class="stat" id="pase">
       <div class="cb" role="img" aria-label="Tiempo de cocción: la Nueva Olla de Presión usa un tercio menos que una olla normal">
@@ -260,13 +292,15 @@ if(n&&window.clarity)clarity('event',n);},true);
   </div>
 </section>
 
+<div class="pausa" data-fondo="1"><p class="pausa-t">Más tiempo en la mesa,<br><span class="hl">menos en la estufa</span></p></div>
+
 <!-- 4 · RECETAS -->
-<section class="sec" id="recetas" aria-labelledby="rec-t">
+<section class="sec" id="recetas" aria-labelledby="rec-t" data-fondo="1">
   <div class="wrap">
     <div class="rec-head">
       <div>
         <p class="eyebrow rv">Del recetario oficial Royal Prestige®</p>
-        <h2 class="h2 rv" id="rec-t">Lo que sale de esta olla</h2>
+        <h2 class="h2 rv" id="rec-t">Lo que sale de <span class="hl-dk">esta olla</span></h2>
       </div>
       <p class="lead rv d1">Seis recetas del recetario oficial de la Olla de Presión, con su tiempo total. Al lado, lo que dicen quienes ya la tienen.</p>
     </div>
@@ -340,7 +374,7 @@ if(n&&window.clarity)clarity('event',n);},true);
 <section class="sec" id="resenas" aria-labelledby="res-t">
   <div class="wrap">
     <p class="eyebrow rv">Más reseñas</p>
-    <h2 class="h2 rv" id="res-t">No nos creas a nosotros. Créeles a ellas.</h2>
+    <h2 class="h2 rv" id="res-t">No nos creas a nosotros. <span class="hl-dk">Créeles a ellas.</span></h2>
     <p class="lead rv d1">DR Company California tiene 5.0 estrellas en Google, con 5 opiniones. Aquí están todas, junto con lo que dicen otras clientas de Royal Prestige®.</p>
   </div>
   <div class="rail" id="rail" aria-roledescription="carrusel" aria-label="Reseñas de clientas">
@@ -357,19 +391,19 @@ if(n&&window.clarity)clarity('event',n);},true);
 </section>
 
 <!-- 5 · TAMAÑOS -->
-<section class="sec" id="tamanos" aria-labelledby="tam-t">
+<section class="sec" id="tamanos" aria-labelledby="tam-t" data-fondo="2">
   <div class="wrap">
     <div class="sizes-grid">
       <figure class="sizes-fig rv"><img src="assets/rec/tamanos.webp" srcset="assets/rec/tamanos-sm.webp 600w, assets/rec/tamanos.webp 860w" sizes="(max-width:860px) 90vw, 680px" alt="Nueva Olla de Presión Royal Prestige en sus dos tamaños, 10 y 6 litros" width="860" height="660" loading="lazy"></figure>
       <div>
         <p class="eyebrow rv">Elige la tuya</p>
-        <h2 class="h2 rv">Un tamaño para cada familia</h2>
+        <h2 class="h2 rv" id="tam-t">Un tamaño para <span class="hl-dk">cada familia</span></h2>
         <div class="size-opts">
           <div class="size rv"><b>6 L</b><span><strong>Para el día a día</strong>Familias de 2 a 4 personas</span></div>
           <div class="size rv d1"><b>10 L</b><span><strong>Para la familia grande</strong>Familias grandes y reuniones</span></div>
         </div>
         <p class="same rv">Las dos traen los mismos 5 mecanismos, el mismo acero y la misma garantía limitada de 50 años.</p>
-        <a class="btn btn-blue rv" href="https://ar.drcc.online"><svg class="ic" aria-hidden="true"><use href="#i-move"/></svg>Verla en mi cocina</a>
+        <a class="btn btn-ar rv" href="https://ar.drcc.online"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z"/><circle cx="12" cy="13.2" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Verla en mi cocina</a>
       </div>
     </div>
     <div class="facts">
@@ -393,7 +427,7 @@ if(n&&window.clarity)clarity('event',n);},true);
 <section class="sec" id="actualiza" aria-labelledby="upg-t">
   <div class="wrap">
     <p class="eyebrow rv">Programa de actualización</p>
-    <h2 class="h2 rv" id="upg-t">¿Ya tienes la olla modelo anterior? Actualízala.</h2>
+    <h2 class="h2 rv" id="upg-t">¿Ya tienes la olla modelo anterior? <span class="hl-dk">Actualízala.</span></h2>
     <p class="lead rv d1">Royal Prestige® creó un programa para clientes con la Pressure Cooker modelo anterior: puedes obtener la nueva tapa con 5 mecanismos de seguridad a un precio especial de lealtad.</p>
     <div class="upg-ba">
       <figure class="rv"><img src="assets/img/upgrade_before.jpg" alt="Tapa del modelo anterior con 4 mecanismos" width="1079" height="720" loading="lazy"><figcaption><span class="chip">Antes · 4 mecanismos</span></figcaption></figure>
@@ -418,14 +452,14 @@ if(n&&window.clarity)clarity('event',n);},true);
   </div>
 </section>
 
-<div class="strip"><p>Los productos Royal Prestige® no se venden en tiendas ni en Amazon. Solo con Distribuidores Autorizados como DR Company California. Pregúntanos por los planes de pago.</p></div>
+<div class="strip" data-fondo="2"><p>Los productos Royal Prestige® no se venden en tiendas ni en Amazon. Solo con Distribuidores Autorizados como DR Company California. Pregúntanos por los planes de pago.</p></div>
 
 <!-- 8 · PREGUNTAS -->
 <section class="sec" id="preguntas" aria-labelledby="faq-t">
   <div class="wrap faq">
     <div>
       <p class="eyebrow rv">Preguntas frecuentes</p>
-      <h2 class="h2 rv" id="faq-t">Lo que más nos preguntan</h2>
+      <h2 class="h2 rv" id="faq-t">Lo que más <span class="hl-dk">nos preguntan</span></h2>
     </div>
     <div>
       <details><summary>¿La olla de presión Royal Prestige es segura?</summary><p>La Nueva Olla de Presión Royal Prestige® tiene 5 mecanismos de seguridad que trabajan juntos para controlar la presión, y está hecha de acero inoxidable 316L.</p></details>
@@ -444,11 +478,11 @@ if(n&&window.clarity)clarity('event',n);},true);
   <div class="cierre-bg" aria-hidden="true"><img src="assets/rec/c-1.webp" alt="" width="700" height="1129" loading="lazy"><img src="assets/rec/c-2.webp" alt="" width="700" height="1129" loading="lazy"><img src="assets/rec/c-3.webp" alt="" width="700" height="1129" loading="lazy"></div>
   <div class="wrap">
     <p class="eyebrow rv">El primer paso</p>
-    <h2 class="rv" id="cierre-t">Tu cocina ya te pidió esta olla</h2>
+    <h2 class="rv" id="cierre-t">Tu cocina ya te pidió <span class="hl">esta olla</span></h2>
     <p class="lead rv d1">Agenda una demostración gratis con DR Company California. Tócala, siente el peso del acero y pregunta todo lo que quieras.</p>
     <div class="cta-row rv d2">
       <a class="btn btn-main" href="https://wa.me/19512068960?text=Hola,%20me%20interesa%20la%20Olla%20de%20Presi%C3%B3n%20Royal%20Prestige.%20%C2%BFMe%20pueden%20dar%20informaci%C3%B3n%3F,%20mi%20nombre%20es%20" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>Escríbenos por WhatsApp</a>
-      <button class="btn btn-glass" type="button" onclick="openCalModal()"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Agenda tu demo gratis</button>
+      <button class="btn btn-ghost" type="button" onclick="openCalModal()"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Agenda tu demo gratis</button>
     </div>
     <a class="tel-link" href="tel:+19512068960"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>o llámanos al (951) 206-8960</a>
   </div>
@@ -484,8 +518,9 @@ if(n&&window.clarity)clarity('event',n);},true);
   </div>
 </div>
 
-<script src="js/hero-flow.js?v=20261216p"></script>
-<script src="js/v2.js?v=20261216p" defer></script>
+<script src="js/hero-flow.js?v=20261216q"></script>
+<script src="js/v2.js?v=20261216q" defer></script>
+<script src="js/dr.js?v=20261216q" defer></script>
 <!-- BARRA FIJA (celular) -->
 <nav class="barra-fija" id="barraFija" aria-label="Contacto rápido">
   <a class="bf-wa" href="https://wa.me/19512068960?text=Hola,%20me%20interesa%20la%20nueva%20Olla%20de%20Presi%C3%B3n,%20mi%20nombre%20es%20" target="_blank"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg> WhatsApp</a>
