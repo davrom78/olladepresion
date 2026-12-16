@@ -208,3 +208,4 @@ footer{background:#F3F5F8}
 footer h3{font:600 12px var(--b);color:var(--muted)}
 /* bordes del cuadro de la olla difuminados: no se nota el recuadro */
 .hx-canvas{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 4%,#000 96%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 4%,#000 96%,transparent 100%);mask-composite:intersect}
+.hx-canvas{filter:brightness(1.012)}
