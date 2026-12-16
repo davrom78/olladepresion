@@ -209,3 +209,28 @@ footer h3{font:600 12px var(--b);color:var(--muted)}
 /* bordes del cuadro de la olla difuminados: no se nota el recuadro */
 .hx-canvas{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 4%,#000 96%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 4%,#000 96%,transparent 100%);mask-composite:intersect}
 .hx-canvas{filter:brightness(1.012)}
+
+/* PORTADA ANIMADA (prueba 12/16/2026): fondo blanco, olla a la derecha, azul desde la izquierda, letras encima */
+.ancla{position:absolute;top:0}
+.hx{--cvR:max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem));--cvW:min(40vw,560px,calc(100svh - var(--navh) - 48px))}
+.hx-shade{position:absolute;z-index:2;top:0;bottom:0;left:0;width:calc(100% - var(--cvR) - var(--cvW) + 40px);background:linear-gradient(90deg,#00295A 0%,#003470 calc(100% - 100px),rgba(0,52,112,0) 100%);pointer-events:none}
+@media (min-width:761px){
+  .hx-view{right:var(--cvR);width:var(--cvW)}
+  .hx-copy{max-width:min(460px,calc(100vw - var(--cvR) - var(--cvW) - 220px))}
+}
+.hx-copy .eyebrow{color:var(--mango);letter-spacing:.14em;margin-bottom:18px}
+.hx h1{margin:0 0 20px;font:700 clamp(34px,3.3vw,56px)/1.1 var(--d);letter-spacing:-.02em;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hx h1 .h1-l{display:block;white-space:nowrap}
+.hx-copy .hx-lead{margin:0 0 30px;color:#E6EEF8;font-size:clamp(17px,1.3vw,20px);line-height:1.6}
+.hx .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hx-cue{left:var(--cvL,max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem)));transform:none;color:#CFE0F5}
+.hx-progress{z-index:5}
+@media (max-width:760px){
+  .hx-shade{display:none}
+  .hx-view::after{height:64%;background:linear-gradient(to top,#00295A 0%,#00295A 42%,rgba(0,41,90,.7) 62%,rgba(0,41,90,0) 100%)}
+  .hx-wrap{text-align:center;padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+  .hx h1{font-size:clamp(30px,8.6vw,42px);margin-bottom:12px}
+  .hx-copy .hx-lead{margin:0 auto 20px;font-size:16px}
+  .hx .hero-cta{flex-direction:column;align-items:stretch;max-width:420px;margin:0 auto}
+  .hx .hero-cta .btn{min-height:50px}
+}
