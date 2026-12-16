@@ -53,6 +53,12 @@
       g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(1, 'rgba(255,255,255,0)');
       ctx.fillStyle = g; ctx.fillRect(bl - fw, y, fw + 2 * sx, dh);
     }
+    // La sombra de abajo llega al borde de la foto: se alarga y se desvanece para que no se vea una línea.
+    var yb = Math.floor(y + dh) - 2, fh = Math.max(H - yb, 1);
+    ctx.drawImage(canvas, 0, yb, W, 1, 0, yb, W, fh);
+    var g2 = ctx.createLinearGradient(0, yb, 0, Math.min(H, yb + H * 0.05));
+    g2.addColorStop(0, 'rgba(255,255,255,0)'); g2.addColorStop(1, 'rgba(255,255,255,1)');
+    ctx.fillStyle = g2; ctx.fillRect(0, yb, W, fh);
   }
   var probe = document.createElement('canvas'), pctx = probe.getContext('2d', { willReadFrequently: true });
   function band(im){
