@@ -3,7 +3,7 @@
   --bg:#080808;--bg2:#0F0F0F;--bg3:#141414;--bg4:#1A1A1A;
   --text:#F5F5F5;--text2:#CCCCCC;--dim:#888;--dim2:#555;
   --red:#B82525;--red2:#D43333;
-  --gold:#C9A84C;--gold2:#E0C068;--gold-soft:rgba(201,168,76,.1);
+  --gold:#C9A84C;--gold2:#E0C068;--gold-soft:rgba(0,77,153,.1);
   --green:#178A42;
   --serif:'Playfair Display',Georgia,serif;
   --sans:'Inter',system-ui,sans-serif;
@@ -26,7 +26,7 @@ a{text-decoration:none}
 .h2 strong{font-weight:600;color:var(--red2)}
 .p{color:var(--text2);line-height:1.8;font-weight:300;font-size:1rem}
 .gold-line{width:50px;height:2px;background:var(--gold);border-radius:2px}
-.divider{height:1px;max-width:180px;margin:0 auto;background:linear-gradient(90deg,transparent,rgba(201,168,76,.25),transparent)}
+.divider{height:1px;max-width:180px;margin:0 auto;background:linear-gradient(90deg,transparent,rgba(0,77,153,.25),transparent)}
 
 
 /* ═══ HERO SCROLL-LOCKED FRAME ENGINE ═══ */
@@ -36,7 +36,7 @@ a{text-decoration:none}
 .btn i{font-style:normal;font-size:1.1rem}
 .btn-wa{background:#178A42;color:#fff}
 .btn-wa:hover{background:#14753A;transform:translateY(-2px);box-shadow:0 12px 40px rgba(23,138,66,.25)}
-.btn-gold{background:transparent;color:var(--gold);border:1px solid rgba(201,168,76,.35)}
+.btn-gold{background:transparent;color:var(--gold);border:1px solid rgba(0,77,153,.35)}
 .btn-gold:hover{background:var(--gold);color:var(--bg);transform:translateY(-2px)}
 .btn-ghost{background:transparent;color:var(--text2);border:1px solid rgba(255,255,255,.1)}
 .btn-ghost:hover{border-color:rgba(255,255,255,.3);transform:translateY(-2px)}
@@ -62,7 +62,7 @@ a{text-decoration:none}
 /* ═══ SAFETY ═══ */
 .safety-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:.85rem;margin-top:3rem}
 .sc{background:var(--bg2);border:1px solid rgba(255,255,255,.04);border-radius:14px;padding:1.75rem 1.25rem;text-align:center;transition:border-color .3s,transform .3s}
-.sc:hover{border-color:rgba(201,168,76,.25);transform:translateY(-3px)}
+.sc:hover{border-color:rgba(0,77,153,.25);transform:translateY(-3px)}
 .sc-icon{width:46px;height:46px;border-radius:11px;background:var(--gold-soft);display:flex;align-items:center;justify-content:center;font-size:1.25rem;margin:0 auto .85rem}
 .sc h3{font-size:.92rem;font-weight:600;margin-bottom:.3rem}
 .sc p{font-size:.88rem;color:var(--dim);line-height:1.55;font-weight:300}
@@ -180,7 +180,7 @@ footer p{font-size:.6rem;color:rgba(255,255,255,.18);line-height:2.2}
 @keyframes breathe{0%,100%{opacity:.7}50%{opacity:.25}}
 
 /* ═══ UPGRADE PROGRAM ═══ */
-.upgrade-box{background:var(--bg2);border:1px solid rgba(201,168,76,.15);border-radius:20px;padding:clamp(2rem,5vw,3.5rem);position:relative;overflow:hidden}
+.upgrade-box{background:var(--bg2);border:1px solid rgba(0,77,153,.15);border-radius:20px;padding:clamp(2rem,5vw,3.5rem);position:relative;overflow:hidden}
 .upgrade-box::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--red2),var(--gold));opacity:.6}
 .upgrade-badge{position:absolute;top:16px;right:20px;background:var(--gold);color:var(--bg);font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;padding:.3rem .75rem;border-radius:6px;font-weight:700}
 .upgrade-inner{margin-bottom:2.5rem}
@@ -201,7 +201,7 @@ footer p{font-size:.6rem;color:rgba(255,255,255,.18);line-height:2.2}
 
 .upgrade-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.85rem;margin-bottom:2.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.04)}
 .upg-step{text-align:center}
-.upg-step-num{width:32px;height:32px;border-radius:50%;background:var(--gold-soft);border:1px solid rgba(201,168,76,.25);color:var(--gold);font-family:var(--serif);font-size:.9rem;display:flex;align-items:center;justify-content:center;margin:0 auto .65rem}
+.upg-step-num{width:32px;height:32px;border-radius:50%;background:var(--gold-soft);border:1px solid rgba(0,77,153,.25);color:var(--gold);font-family:var(--serif);font-size:.9rem;display:flex;align-items:center;justify-content:center;margin:0 auto .65rem}
 .upg-step h3{font-size:.88rem;font-weight:600;margin-bottom:.25rem;font-family:var(--sans)}
 .upg-step p{font-size:.82rem;color:var(--dim);line-height:1.5;font-weight:300}
 
