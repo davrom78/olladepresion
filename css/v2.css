@@ -136,7 +136,7 @@ p,li,span,label,dd{text-wrap:pretty}
 }
 /* más reseñas (carril) */
 #resenas{background:var(--bg)}
-.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:5vh max(5vw,calc((100vw - 1180px)/2)) 3vh;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rail{--rp:max(5vw,calc((100vw - 1180px)/2));display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:5vh var(--rp) 3vh;scroll-padding-inline:var(--rp);scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .rail::-webkit-scrollbar{display:none}
 .rail .review{flex:0 0 min(380px,84vw);scroll-snap-align:start;background:var(--paper);box-shadow:0 30px 60px -44px rgba(0,0,0,.4);transition:opacity .4s ease}
 .rail .review.rv{opacity:1;transform:none}
