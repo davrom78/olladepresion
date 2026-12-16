@@ -102,6 +102,9 @@ html,body{overflow-x:clip}
   .hx-call{width:44px;padding:0;justify-content:center}
   .hx-view{inset:0;width:auto;right:0}
   .hx-canvas{width:100%;height:100%;aspect-ratio:auto;max-height:none;border-radius:0;box-shadow:none}
+  .hx-canvas{transform:translateY(-12svh) scale(.82);transform-origin:50% 0;transition:transform .5s var(--hx-ease)}
+  .js .hx.past-1 .hx-canvas{transform:none}
+  .hx-cue{display:none}
   .hx-view::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to top,var(--hx-fade) 0%,var(--hx-fade) 45%,var(--hx-fade-0) 100%);transition:opacity .35s var(--hx-ease)}
   .js .hx.past-1 .hx-view::after{opacity:0}
   .hx-wrap{align-items:flex-end;align-items:safe flex-end;padding:96px 1.25rem 2.75rem}
@@ -124,6 +127,6 @@ html,body{overflow-x:clip}
 
 /* Reducir movimiento: sin animaciones decorativas */
 @media (prefers-reduced-motion:reduce){
-  .hx-copy,.hx-ch,.hx-cue,.hx-btn,.hx-call,.hx-view::after{transition:none}
+  .hx-copy,.hx-ch,.hx-cue,.hx-btn,.hx-call,.hx-view::after,.hx-canvas{transition:none}
   .hx-btn-main:hover{transform:none}
 }
