@@ -42,13 +42,13 @@ html,body{overflow-x:clip}
 .hx-call svg{width:18px;height:18px}
 
 /* Video vertical que avanza con el scroll */
-.hx-view{position:absolute;z-index:1;pointer-events:none;top:88px;bottom:32px;right:max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem));width:min(44vw,calc((100svh - 120px) * 3 / 4));
+.hx-view{position:absolute;z-index:1;pointer-events:none;top:88px;bottom:32px;right:max(clamp(1.25rem,4vw,3rem),calc((100% - 1160px)/2 + 3rem));width:min(40vw,520px,calc((100svh - 120px) * 3 / 4));
   display:flex;align-items:center}
 .hx-canvas{display:block;width:100%;aspect-ratio:3/4;max-height:calc(100svh - 120px);border-radius:24px;background:var(--hx-bg) url(../assets/flow/f001.webp) center/cover no-repeat}
 /* Texto principal */
 .hx-wrap{position:relative;z-index:3;height:100%;max-width:1160px;margin:0 auto;display:flex;align-items:center;align-items:safe center;
   padding:96px clamp(1.25rem,4vw,3rem) 72px}
-.hx-copy{max-width:560px;min-width:0;transition:opacity .35s var(--hx-ease),transform .35s var(--hx-ease)}
+.hx-copy{max-width:520px;min-width:0;transition:opacity .35s var(--hx-ease),transform .35s var(--hx-ease)}
 .hx h1{margin:0;font-family:var(--hx-serif);font-weight:500;font-size:clamp(2rem,min(4.8vw,7vh),3.7rem);line-height:1.07;letter-spacing:-.02em;
   overflow-wrap:break-word;text-wrap:balance;color:var(--hx-ink)}
 .hx-kw{display:block;margin-bottom:.9rem;font:600 1rem/1.35 var(--hx-sans);letter-spacing:0;color:var(--hx-royal)}
