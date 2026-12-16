@@ -55,7 +55,7 @@ p,li,span,label,dd{text-wrap:pretty}
 .flap i.f{animation:flp .09s linear}
 @keyframes flp{50%{transform:scaleY(.08)}}
 .flap-s{font-size:clamp(18px,2.6vw,34px)}
-.flap-b{font-size:clamp(54px,12vw,170px)}
+.flap-b{font-size:clamp(54px,9vw,128px)}
 .flap-b i{width:1.12em;color:#fff}
 .miedo-t{text-align:center;max-width:820px;margin:0 auto}
 .miedo-t .lead{margin-left:auto;margin-right:auto}
@@ -75,7 +75,7 @@ p,li,span,label,dd{text-wrap:pretty}
 .scard{position:sticky;display:grid;grid-template-columns:1fr 1fr;height:min(74vh,620px);margin-bottom:7vh;border-radius:30px;overflow:hidden;background:var(--paper);box-shadow:0 40px 80px -46px rgba(10,22,48,.55),0 0 0 1px var(--line);transform-origin:50% 0;will-change:transform}
 .scard:nth-child(1){top:12vh}.scard:nth-child(2){top:13.5vh}.scard:nth-child(3){top:15vh}.scard:nth-child(4){top:16.5vh}.scard:nth-child(5){top:18vh}
 .scard figure{margin:0;position:relative;background:#EEF1F5}
-.scard figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scard figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
 .scard .st{display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,5vw,64px)}
 .scard .n{font:700 clamp(56px,7vw,96px)/.9 var(--d);letter-spacing:-.05em;background:linear-gradient(180deg,var(--royal),#7DB2EA);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:22px}
 .scard h3{font-size:clamp(24px,2.6vw,36px);margin-bottom:14px}
@@ -224,7 +224,9 @@ p,li,span,label,dd{text-wrap:pretty}
 
 /* 9 · CIERRE con foto */
 #cierre{position:relative;min-height:88vh;min-height:88svh;display:flex;align-items:flex-end;padding:0 0 clamp(64px,10vh,110px);color:#fff;overflow:hidden}
-#cierre>picture,#cierre>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#cierre .cierre-bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+#cierre .cierre-bg img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){#cierre .cierre-bg{grid-template-columns:1fr}#cierre .cierre-bg img:not(:first-child){display:none}}
 #cierre::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(6,14,30,.92) 0,rgba(6,14,30,.72) 38%,rgba(6,14,30,.2) 72%,rgba(6,14,30,0))}
 #cierre .wrap{position:relative;z-index:2;text-align:center}
 #cierre .eyebrow{color:var(--sky)}
