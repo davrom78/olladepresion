@@ -263,4 +263,4 @@ footer{background:var(--bg);color:var(--ink2);border-top:1px solid var(--line);p
 .hx{--hx-bg:#fff}
 .hx-view{width:min(44vw,600px,calc(100svh - 140px))}
 .hx-canvas{aspect-ratio:1/1;max-height:calc(100svh - 140px);border-radius:0;box-shadow:none;background:#fff url(../assets/flow/f001.webp) center/contain no-repeat}
-@media (max-width:860px){.hx-view{width:auto}.hx-canvas{aspect-ratio:auto;max-height:none;background-size:contain}}
+@media (max-width:760px){.hx-view{width:auto}.hx-canvas{aspect-ratio:auto;max-height:none;background-size:contain}}
