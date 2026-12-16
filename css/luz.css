@@ -198,3 +198,10 @@ footer p{font-size:.82rem;color:var(--dim)}
 .safety-grid .sc-icon{margin:0 0 .85rem;color:var(--gold);font:700 1.05rem/1 var(--sans)}
 @media (min-width:1100px){.safety-grid{flex-wrap:nowrap}.safety-grid .sc{max-width:none;flex:1 1 0}}
 @media (max-width:640px){.safety-grid .sc{max-width:none;flex-basis:100%}}
+
+/* ── MENOS ESPACIO VACÍO ENTRE SECCIONES ── */
+.sec{padding:clamp(3rem,7vw,5.5rem) 0}
+.turn{padding:clamp(2.5rem,6vw,4rem) clamp(1.25rem,4vw,3rem)}
+.divider{margin:0 auto}
+.testi-track{padding-bottom:1rem}
+.tc-source{font-size:.8rem;color:var(--dim)}
