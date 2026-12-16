@@ -41,7 +41,38 @@
     var im = imgs[i], s = Math.min(W / im.naturalWidth, H / im.naturalHeight) * 0.88, dw = im.naturalWidth * s, dh = im.naturalHeight * s;
     ctx.fillStyle = '#fff';
     ctx.fillRect(0, 0, W, H);
-    ctx.drawImage(im, (W - dw) / 2, (H - dh) / 2, dw, dh);
+    var x = (W - dw) / 2, y = (H - dh) / 2;
+    ctx.drawImage(im, x, y, dw, dh);
+    // Algunas tomas de la tapa traen una sombra gris a la izquierda que termina en una línea recta.
+    // Se suaviza solo ese fondo hacia blanco (la olla no se toca) para que no parezca un corte.
+    var c = band(im);
+    if(c){
+      var sx = dw / im.naturalWidth, bl = x + c * sx, fw = Math.max(bl, W * 0.12);
+      ctx.drawImage(im, c + 2, 0, 1, im.naturalHeight, bl - fw, y, fw + 2 * sx, dh);
+      var g = ctx.createLinearGradient(bl - fw, 0, bl + 2 * sx, 0);
+      g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g; ctx.fillRect(bl - fw, y, fw + 2 * sx, dh);
+    }
+  }
+  var probe = document.createElement('canvas'), pctx = probe.getContext('2d', { willReadFrequently: true });
+  function band(im){
+    if(im._band !== undefined) return im._band;
+    im._band = null;
+    try{
+      var nw = im.naturalWidth, nh = im.naturalHeight;
+      probe.width = nw; probe.height = 1;
+      pctx.drawImage(im, 0, Math.round(nh * 0.5), nw, 1, 0, 0, nw, 1);
+      var d = pctx.getImageData(0, 0, nw, 1).data, v = function(k){ return (d[k*4] + d[k*4+1] + d[k*4+2]) / 3; };
+      for(var k = 3; k < nw * 0.4; k++){
+        if(v(k) < 251){
+          var flat = true;
+          for(var j = k; j < k + 12; j++) if(v(j) < 225 || v(j) > 252) { flat = false; break; }
+          if(flat && v(k - 3) >= 253) im._band = k;
+          break;
+        }
+      }
+    }catch(e){}
+    return im._band;
   }
   function progress(){
     if(pinTotal <= 0) return 0;
