@@ -27,8 +27,8 @@
 html,body{overflow-x:clip}
 
 /* Zona fija: la olla se desarma mientras se baja */
-.hx{position:relative;height:460vh;background:var(--hx-bg)}
-.hx-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:var(--hx-ink)}
+.hx{position:relative;height:460vh;height:460svh;background:var(--hx-bg)}
+.hx-stage{position:sticky;top:0;height:100vh;height:100svh;height:100svh;overflow:hidden;color:var(--hx-ink)}
 
 /* Barra de marca */
 .hx-bar{position:absolute;top:0;left:0;right:0;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:1rem;
@@ -90,12 +90,12 @@ html,body{overflow-x:clip}
 
 /* Sin JavaScript: olla armada quieta, sin capítulos */
 .no-js .hx{height:auto}
-.no-js .hx-stage{position:relative;height:100vh;height:100svh}
+.no-js .hx-stage{position:relative;height:100vh;height:100svh;height:100svh}
 .no-js .hx-panel,.no-js .hx-progress,.no-js .hx-cue{display:none}
 
 /* Celular */
 @media (max-width:760px){
-  .hx{height:400vh}
+  .hx{height:400vh;height:400svh}
   .hx-logo{height:28px}
   .hx-badge{height:38px;width:38px}
   .hx-call span{display:none}

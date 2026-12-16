@@ -5,8 +5,10 @@
    ═══════════════════════════════════════════════════════════ */
 :root{
   /* Colores de marca de drcompany.online (azul royal, amarillo mango, negro y rojo del logo) */
-  --bg:#FFFFFF;          /* fondo blanco limpio */
-  --bg2:#FFFFFF;         /* tarjetas */
+  --bg:#FCFDFE;          /* blanco con un toque azul */
+  --on-accent:#F7FAFF;   /* letra sobre azul o verde */
+  --paper:#FDFEFF;       /* tarjetas y botones claros */
+  --bg2:var(--paper);         /* tarjetas */
   --bg3:#F3F6FA;         /* bandas alternas, gris azulado muy suave */
   --bg4:#E4EAF2;
   --text:#0A1630;        /* azul tinta */
@@ -41,7 +43,7 @@ body{background:var(--bg);color:var(--text)}
 .cb-label{font-size:.9rem;color:var(--text2)}
 .cb-bar{font-size:.85rem;height:40px}
 .cb-bar-old{background:var(--bg4);color:var(--text2)}
-.cb-bar-new{color:#fff;font-size:.85rem}
+.cb-bar-new{color:var(--on-accent);font-size:.85rem}
 .sb-row{font-size:1rem;border-bottom:1px solid var(--line)}
 .sb-row:last-child{color:var(--gold2)}
 .tag{font-size:.75rem;color:var(--red);border-color:var(--red)}
@@ -56,14 +58,14 @@ body{background:var(--bg);color:var(--text)}
 .sz-desc{font-size:.95rem;color:var(--text2)}
 .sz-tag{font-size:.85rem;color:var(--gold2)}
 .sz-vol small{font-size:1.1rem}
-.sz-pop{font-size:.7rem;color:#fff}
+.sz-pop{font-size:.7rem;color:var(--on-accent)}
 .w-word{color:var(--text2)}
 .w-sub{font-size:1.02rem}
 .urgency p{font-size:1rem;color:var(--text2)}
 .urgency b{color:var(--red)}
-.upgrade-badge{font-size:.7rem;color:#fff}
+.upgrade-badge{font-size:.7rem;color:var(--on-accent)}
 .upg-slider-label-old,.upg-slider-label-new{font-size:.75rem}
-.upg-slider-label-new{color:#fff}
+.upg-slider-label-new{color:var(--on-accent)}
 .upg-step h3{font-size:1rem}
 .upg-step p{font-size:.95rem}
 .upg-ben{font-size:1rem;color:var(--text2);background:var(--bg3)}
@@ -101,7 +103,7 @@ body{background:var(--bg);color:var(--text)}
 .btn-gold:hover{background:var(--gold);color:#0A1630}
 .btn-ghost{color:var(--text);border:1.5px solid rgba(10,22,48,.25)}
 .btn-ghost:hover{border-color:var(--text)}
-.btn-ar{background:#fff;color:#0A1630}
+.btn-ar{background:var(--paper);color:#0A1630}
 .btn-ar:hover{transform:translateY(-2px)}
 
 /* ── PIE DE PÁGINA ── */
@@ -119,8 +121,8 @@ footer p{font-size:.82rem;color:var(--dim)}
     transform:translateY(110%);transition:transform .35s var(--ease)}
   .barra-fija.ver{transform:none}
   .barra-fija a{flex:1;display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:54px;border-radius:14px;font-family:var(--sans);font-weight:700;font-size:1.02rem}
-  .barra-fija .bf-wa{background:#178A42;color:#fff;flex:1.6}
-  .barra-fija .bf-tel{background:#fff;color:#0A1630;border:1.5px solid rgba(10,22,48,.2)}
+  .barra-fija .bf-wa{background:#178A42;color:var(--on-accent);flex:1.6}
+  .barra-fija .bf-tel{background:var(--paper);color:#0A1630;border:1.5px solid rgba(10,22,48,.2)}
   footer{padding-bottom:6rem}
 }
 
@@ -129,7 +131,7 @@ footer p{font-size:.82rem;color:var(--dim)}
 
 /* ── PREGUNTAS FRECUENTES ── */
 .faq .wrap{max-width:760px}
-.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;box-shadow:var(--shadow);overflow:hidden}
+.faq-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;box-shadow:var(--shadow);overflow:hidden}
 .faq-item summary{cursor:pointer;list-style:none;padding:1.15rem 3rem 1.15rem 1.35rem;font-family:var(--serif);font-size:1.12rem;font-weight:600;color:var(--text);position:relative;min-height:56px}
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary::after{content:'+';position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-family:var(--sans);font-size:1.6rem;color:var(--gold2);transition:transform .3s}
@@ -139,7 +141,36 @@ footer p{font-size:.82rem;color:var(--dim)}
 /* ── PUNTITOS DEL CARRUSEL: pequeños y normales ── */
 .testi-nav{gap:.25rem;align-items:center}
 .testi-dot{min-width:0;min-height:0;width:28px;height:28px;padding:0;box-sizing:border-box;border-radius:999px;background:none;position:relative;transform:none}
-.testi-dot::before{content:'';position:absolute;left:50%;top:50%;width:8px;height:8px;border-radius:999px;background:rgba(10,22,48,.22);transform:translate(-50%,-50%);transition:width .3s,background .3s}
+.testi-dot::before{content:'';position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:999px;background:rgba(10,22,48,.22);transition:transform .3s,background-color .3s}
 .testi-dot.active{background:none;transform:none}
-.testi-dot.active::before{width:22px;background:var(--gold)}
+.testi-dot.active::before{transform:scaleX(2.6);background:var(--gold)}
 .testi-dot:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ── SISTEMA DE LETRAS (12/16/2026) ──
+   2 familias: Playfair Display solo para títulos (h1/h2), Inter para todo lo demás.
+   Etiquetas sin mayúsculas forzadas ni letras separadas. */
+:root{--t-label:.95rem;--t-body:1.05rem;--t-small:.9rem}
+.ey{font-size:var(--t-label);letter-spacing:0;text-transform:none;font-weight:600;color:var(--gold2);margin-bottom:.75rem}
+.tag{letter-spacing:.02em;text-transform:none;font-size:.8rem}
+.sz-pop,.upgrade-badge,.upg-slider-label-old,.upg-slider-label-new{letter-spacing:.04em}
+.pc h3,.sc h3,.upg-step h3{font-family:var(--sans);font-weight:700;letter-spacing:0}
+
+/* ── BARRAS DE TIEMPO: proporcionales (misma escala para todas, 5 h = 100%) ── */
+.comp-bars{gap:1.1rem}
+.cb-legend{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap;font-size:var(--t-small);color:var(--text2);margin:0 0 .25rem}
+.cb-key{display:inline-block;width:14px;height:10px;border-radius:3px;margin-left:.35rem}
+.cb-key:first-child{margin-left:0}
+.cb-key-old{background:var(--bg4)}
+.cb-key-new{background:var(--gold)}
+.cb-label{font-family:var(--sans);font-size:1rem;font-weight:600;color:var(--text);letter-spacing:0;text-transform:none;margin-bottom:.35rem}
+.cb-row{display:flex;align-items:center;gap:.6rem;margin-top:.3rem}
+.cb-track{flex:1;min-width:0}
+.cb .cb-bar{height:14px;padding:0;border-radius:7px;min-width:6px;font-size:0}
+.cb .cb-bar-old{width:var(--w);background:var(--bg4)}
+.cb .cb-bar-new{width:var(--w);background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 1.2s var(--ease)}
+.cb .cb-bar-new.go{transform:scaleX(1)}
+.cb-val{flex:none;width:5.2rem;font-size:var(--t-small);color:var(--text2);font-variant-numeric:tabular-nums}
+.cb-val-new{color:var(--gold2);font-weight:700}
+@media (prefers-reduced-motion:reduce){.cb .cb-bar-new{transition:none}}
+.cb-val{width:auto;min-width:3.5rem}
+.cb-note{font-size:var(--t-small);color:var(--dim);line-height:1.6;margin:.5rem 0 0}

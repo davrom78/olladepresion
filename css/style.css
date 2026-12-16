@@ -32,9 +32,9 @@ a{text-decoration:none}
 /* ═══ HERO SCROLL-LOCKED FRAME ENGINE ═══ */
 
 /* ═══ BUTTONS ═══ */
-.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.85rem 1.8rem;border-radius:100px;font-family:var(--sans);font-size:.82rem;font-weight:500;transition:all .35s var(--ease);border:none;cursor:pointer;letter-spacing:.015em}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.85rem 1.8rem;border-radius:100px;font-family:var(--sans);font-size:.82rem;font-weight:500;transition:transform .35s var(--ease),background-color .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease);border:none;cursor:pointer;letter-spacing:.015em}
 .btn i{font-style:normal;font-size:1.1rem}
-.btn-wa{background:#178A42;color:#fff}
+.btn-wa{background:#178A42;color:#F7FAFF}
 .btn-wa:hover{background:#14753A;transform:translateY(-2px);box-shadow:0 12px 40px rgba(23,138,66,.25)}
 .btn-gold{background:transparent;color:var(--gold);border:1px solid rgba(0,77,153,.35)}
 .btn-gold:hover{background:var(--gold);color:var(--bg);transform:translateY(-2px)}
@@ -74,7 +74,7 @@ a{text-decoration:none}
 .cb-label{font-size:.72rem;color:var(--dim);letter-spacing:.05em;font-weight:500}
 .cb-bar{height:32px;border-radius:8px;display:flex;align-items:center;padding:0 .75rem;font-size:.72rem;font-weight:500;white-space:nowrap;box-sizing:border-box}
 .cb-bar-old{background:rgba(255,255,255,.06);color:rgba(255,255,255,.5);width:100%}
-.cb-bar-new{width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));color:var(--bg);font-weight:600;font-size:.68rem;justify-content:flex-end;transition:width 1.8s var(--ease);overflow:hidden}
+.cb-bar-new{width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));color:var(--bg);font-weight:600;font-size:.68rem;justify-content:flex-end;overflow:hidden}
 .cb-bar-new.go{width:var(--w)}
 
 .comp-text .h2{margin-bottom:1.25rem}
@@ -170,9 +170,9 @@ footer p{font-size:.6rem;color:rgba(255,255,255,.18);line-height:2.2}
 /* ═══ CALENDAR MODAL ═══ */
 .cal-modal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:1.5rem}
 .cal-modal.open{display:flex}
-.cal-modal-inner{background:#FFFFFF;border:none;border-radius:16px;padding:1rem 1rem 2rem;position:relative;max-width:550px;width:100%;max-height:90vh;overflow-y:auto;box-shadow:0 25px 80px rgba(0,0,0,.6)}
+.cal-modal-inner{background:#FDFEFF;border:none;border-radius:16px;padding:1rem 1rem 2rem;position:relative;max-width:550px;width:100%;max-height:90vh;overflow-y:auto;box-shadow:0 25px 80px rgba(0,0,0,.6)}
 .cal-close{position:absolute;top:8px;right:12px;background:none;border:none;color:#333;font-size:1.5rem;cursor:pointer;z-index:10;transition:color .3s}
-.cal-close:hover{color:#000}
+.cal-close:hover{color:#0A1630}
 
 /* ═══ ANIMATIONS ═══ */
 @keyframes fadeIn{to{opacity:1}}
