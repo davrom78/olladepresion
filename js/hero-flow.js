@@ -54,6 +54,7 @@
       ctx.fillStyle = g; ctx.fillRect(bl - fw, y, fw + 2 * sx, dh);
     }
   }
+  var dbg = /[?&]dbg/.test(location.search);
   var probe = document.createElement('canvas'), pctx = probe.getContext('2d', { willReadFrequently: true });
   function band(im){
     if(im._band !== undefined) return im._band;
@@ -71,7 +72,8 @@
           break;
         }
       }
-    }catch(e){}
+    }catch(e){ if(dbg) document.title = 'ERR ' + e.name; }
+    if(dbg) document.title = 'band ' + im._band + ' ' + im.src.slice(-9);
     return im._band;
   }
   function progress(){
@@ -98,7 +100,7 @@
   function go(){ if(!running){ running = true; requestAnimationFrame(tick); } }
   function load(i, cb){
     if(imgs[i]){ cb && cb(); return; }
-    var im = new Image(); im.decoding = 'async'; imgs[i] = im;
+    var im = new Image(); im.crossOrigin = 'anonymous'; im.decoding = 'async'; imgs[i] = im;
     im.onload = function(){ ok[i] = true; lastKey = ''; go(); cb && cb(); };
     im.onerror = function(){ cb && cb(); };
     im.src = url(i);
