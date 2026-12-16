@@ -54,7 +54,6 @@
       ctx.fillStyle = g; ctx.fillRect(bl - fw, y, fw + 2 * sx, dh);
     }
   }
-  var dbg = /[?&]dbg/.test(location.search);
   var probe = document.createElement('canvas'), pctx = probe.getContext('2d', { willReadFrequently: true });
   function band(im){
     if(im._band !== undefined) return im._band;
@@ -72,8 +71,7 @@
           break;
         }
       }
-    }catch(e){ if(dbg) document.title = 'ERR ' + e.name; }
-    if(dbg) document.title = 'band ' + im._band + ' ' + im.src.slice(-9);
+    }catch(e){}
     return im._band;
   }
   function progress(){
