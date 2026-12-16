@@ -87,9 +87,9 @@ h3{font-family:var(--d);font-weight:600;color:var(--royal)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
 @media (max-width:860px){
   .hero{display:block;min-height:0;padding:0 0 44px;text-align:center}
-  .hero-media{position:relative;z-index:auto;width:100%;height:clamp(300px,54svh,520px)}
-  .hero-media img{object-position:50% 78%}
-  .hero-media::before{background:linear-gradient(to top,var(--hero-bg) 0%,rgba(0,41,90,.75) 16%,rgba(0,41,90,0) 46%)}
+  .hero-media{position:relative;z-index:auto;width:100%;height:clamp(280px,46svh,480px);overflow:hidden}
+  .hero-media img{object-position:50% 88%;transform:scale(1.15);transform-origin:50% 80%}
+  .hero-media::before{z-index:1;background:linear-gradient(to top,var(--hero-bg) 0%,rgba(0,41,90,.6) 10%,rgba(0,41,90,0) 26%)}
   .hero-in{margin-top:-56px}
   .hero-text{max-width:none}
   .hero h1{font-size:clamp(32px,9vw,44px);margin-bottom:16px}
@@ -120,8 +120,10 @@ h3{font-family:var(--d);font-weight:600;color:var(--royal)}
 /* 2 · los 5 mecanismos con scroll */
 .hx{--hx-bg:#fff;background:#fff}
 .hx-stage{top:var(--navh);height:calc(100vh - var(--navh));height:calc(100svh - var(--navh))}
-.hx-view{top:24px;bottom:24px;width:min(44vw,600px,calc(100svh - var(--navh) - 48px))}
-.hx-canvas{max-height:calc(100svh - var(--navh) - 48px)}
+@media (min-width:761px){
+  .hx-view{top:24px;bottom:24px;width:min(44vw,600px,calc(100svh - var(--navh) - 48px))}
+  .hx-canvas{max-height:calc(100svh - var(--navh) - 48px)}
+}
 .hx-wrap{padding:40px clamp(1.25rem,4vw,3rem) 64px}
 .hx-copy{max-width:500px}
 .hx h2{margin:0;font-size:clamp(30px,3.4vw,46px);color:var(--royal)}
@@ -130,7 +132,7 @@ h3{font-family:var(--d);font-weight:600;color:var(--royal)}
 .hx-ch-t{font-family:var(--d);font-weight:600;color:var(--royal)}
 .hx-ch-d{color:var(--txt)}
 @media (max-width:760px){
-  .hx-wrap{padding:24px 1.25rem 2.75rem}
+  .hx-wrap{padding:24px 1.25rem calc(92px + env(safe-area-inset-bottom))}
   .hx h2{font-size:clamp(26px,7.4vw,34px)}
 }
 
